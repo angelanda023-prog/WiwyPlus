@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.5.0",
+  "versionCode": 10,
+  "versionName": "1.5.1",
   "url": "https://github.com/angelanda023-prog/WiwyPlus/releases/latest/download/WiwyPlus.apk",
-  "notes": "El botón de favoritos se pone rojo cuando ya está en favoritos, al compartir ahora dice WiwyPlus con tu enlace de descarga directa y en Favoritos las pestañas son iconos."
+  "notes": "En TV, al terminar de comprobar los enlaces el foco se queda en Reproducir, todo el foco del flujo de película y serie es azul, Agregar a mi lista se pone rojo cuando ya está en tu lista y el menú lateral se oculta solo al entrar a los pósters y vuelve con izquierda en la primera columna."
 }
