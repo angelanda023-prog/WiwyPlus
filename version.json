@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.4.9",
+  "versionCode": 9,
+  "versionName": "1.5.0",
   "url": "https://github.com/angelanda023-prog/WiwyPlus/releases/latest/download/WiwyPlus.apk",
-  "notes": "Corrección de la etiqueta de versión. Actualizaciones automáticas desde GitHub."
+  "notes": "El botón de favoritos se pone rojo cuando ya está en favoritos, al compartir ahora dice WiwyPlus con tu enlace de descarga directa y en Favoritos las pestañas son iconos."
 }
