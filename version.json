@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.5.1",
+  "versionCode": 12,
+  "versionName": "1.5.3",
   "url": "https://github.com/angelanda023-prog/WiwyPlus/releases/latest/download/WiwyPlus.apk",
-  "notes": "En TV, al terminar de comprobar los enlaces el foco se queda en Reproducir, todo el foco del flujo de película y serie es azul, Agregar a mi lista se pone rojo cuando ya está en tu lista y el menú lateral se oculta solo al entrar a los pósters y vuelve con izquierda en la primera columna."
+  "notes": "Protección de la aplicación y notificaciones apagadas."
 }
