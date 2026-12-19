@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.5.5",
+  "versionCode": 15,
+  "versionName": "1.5.6",
   "url": "https://github.com/angelanda023-prog/WiwyPlus/releases/latest/download/WiwyPlus.apk",
-  "notes": "Botones separados y avance de 10 segundos en la barra del reproductor, con avance rápido al mantener presionado."
+  "notes": "En Android TV busca actualización cada que se abre, botón Deportes junto a Películas y Series, y al bajar desde Ver más el foco va a la primera portada."
 }
