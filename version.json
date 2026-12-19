@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.5.7",
+  "versionCode": 20,
+  "versionName": "1.5.11",
   "url": "https://github.com/angelanda023-prog/WiwyPlus/releases/latest/download/WiwyPlus.apk",
-  "notes": "Al salir de Deportes en Android TV regresa a Películas en la pestaña superior y en el menú lateral, y Deportes se puede volver a entrar."
+  "notes": "Deportes en Android TV: tarjetas con logos en recientes y en vivo, atrás una vez oculta controles o menús y dos veces sale del evento, favoritos en todas las categorías e Idioma en el menú."
 }
