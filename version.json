@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.5.6",
+  "versionCode": 16,
+  "versionName": "1.5.7",
   "url": "https://github.com/angelanda023-prog/WiwyPlus/releases/latest/download/WiwyPlus.apk",
-  "notes": "En Android TV busca actualización cada que se abre, botón Deportes junto a Películas y Series, y al bajar desde Ver más el foco va a la primera portada."
+  "notes": "Al salir de Deportes en Android TV regresa a Películas en la pestaña superior y en el menú lateral, y Deportes se puede volver a entrar."
 }
